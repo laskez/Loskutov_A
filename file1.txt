@@ -1,1 +1,2 @@
-The first line
+The FIRST line(edited in branch)
+This line was added in branch1
